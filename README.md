@@ -1,2 +1,2 @@
 # Calculater
-A Working Calculater using html,Cssand javascript
+A Working Calculater using html,Css and javascript
